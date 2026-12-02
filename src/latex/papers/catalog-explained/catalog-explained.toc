@@ -1,0 +1,59 @@
+\contentsline {section}{About This Paper}{2}{Doc-Start}%
+\contentsline {section}{\numberline {1}One Premise, Four Equations}{2}{section.1}%
+\contentsline {paragraph}{1. The acceleration.}{2}{paragraph*.1}%
+\contentsline {paragraph}{2. The pressure.}{2}{paragraph*.2}%
+\contentsline {paragraph}{3. Clocks, rulers and light.}{3}{paragraph*.3}%
+\contentsline {paragraph}{4. Orbits.}{3}{paragraph*.4}%
+\contentsline {section}{\numberline {2}The Cosmos}{3}{section.2}%
+\contentsline {paragraph}{Before matter.}{3}{paragraph*.6}%
+\contentsline {paragraph}{The scale of the medium.}{3}{paragraph*.7}%
+\contentsline {paragraph}{The expansion.}{3}{paragraph*.8}%
+\contentsline {paragraph}{Gravitational waves.}{4}{paragraph*.9}%
+\contentsline {section}{\numberline {3}Clusters, Lensing and the Dark Sector}{4}{section.3}%
+\contentsline {paragraph}{Lensing.}{4}{paragraph*.10}%
+\contentsline {paragraph}{What is owed.}{4}{paragraph*.11}%
+\contentsline {section}{\numberline {4}Galaxies: The Relaxation Boundary}{5}{section.4}%
+\contentsline {section}{\numberline {5}Black Holes: Where the Inflow Reaches Light}{5}{section.5}%
+\contentsline {section}{\numberline {6}Waves from Orbiting Pairs}{6}{section.6}%
+\contentsline {section}{\numberline {7}Stars and Their Remnants}{6}{section.7}%
+\contentsline {paragraph}{The Sun.}{6}{paragraph*.12}%
+\contentsline {paragraph}{White dwarfs.}{6}{paragraph*.13}%
+\contentsline {paragraph}{Neutron stars.}{6}{paragraph*.14}%
+\contentsline {section}{\numberline {8}The Solar System}{7}{section.8}%
+\contentsline {paragraph}{Kepler's laws.}{7}{paragraph*.15}%
+\contentsline {paragraph}{Why they do not quite close.}{7}{paragraph*.16}%
+\contentsline {paragraph}{Escape.}{7}{paragraph*.17}%
+\contentsline {paragraph}{Structure.}{7}{paragraph*.18}%
+\contentsline {paragraph}{Gravity assists.}{7}{paragraph*.19}%
+\contentsline {section}{\numberline {9}Light, Radar and Gyroscopes}{7}{section.9}%
+\contentsline {paragraph}{Bending.}{7}{paragraph*.20}%
+\contentsline {paragraph}{Delay.}{8}{paragraph*.21}%
+\contentsline {paragraph}{Gyroscopes.}{8}{paragraph*.22}%
+\contentsline {section}{\numberline {10}The Planet}{8}{section.10}%
+\contentsline {paragraph}{Clocks in orbit.}{8}{paragraph*.23}%
+\contentsline {paragraph}{Tides.}{8}{paragraph*.24}%
+\contentsline {paragraph}{Shape, spin and the slow turning of the axis.}{8}{paragraph*.25}%
+\contentsline {paragraph}{Keeping an atmosphere.}{8}{paragraph*.26}%
+\contentsline {section}{\numberline {11}The Built World and the Measurement of Gravity}{8}{section.11}%
+\contentsline {paragraph}{Plumb lines and levels.}{8}{paragraph*.27}%
+\contentsline {paragraph}{Weighing and holding.}{9}{paragraph*.28}%
+\contentsline {paragraph}{Measuring gravity.}{9}{paragraph*.29}%
+\contentsline {section}{\numberline {12}Environmental Interactions}{9}{section.12}%
+\contentsline {paragraph}{Pressure with depth.}{9}{paragraph*.30}%
+\contentsline {paragraph}{Buoyancy.}{9}{paragraph*.31}%
+\contentsline {paragraph}{Sorting and flowing.}{9}{paragraph*.32}%
+\contentsline {section}{\numberline {13}The Human Scale}{9}{section.13}%
+\contentsline {paragraph}{Weight.}{9}{paragraph*.33}%
+\contentsline {paragraph}{Weightlessness.}{10}{paragraph*.34}%
+\contentsline {paragraph}{Balance.}{10}{paragraph*.35}%
+\contentsline {paragraph}{Falling, jumping and swinging.}{10}{paragraph*.36}%
+\contentsline {section}{\numberline {14}Matter: Where the Inflow Comes From}{10}{section.14}%
+\contentsline {paragraph}{Matter is energy slowed down.}{10}{paragraph*.37}%
+\contentsline {paragraph}{The inflow is matter's intake.}{10}{paragraph*.38}%
+\contentsline {paragraph}{Gravity is matter's upkeep, not its glue.}{10}{paragraph*.39}%
+\contentsline {paragraph}{Clocks are knots counting.}{11}{paragraph*.40}%
+\contentsline {section}{\numberline {15}The Quantum Edge}{11}{section.15}%
+\contentsline {paragraph}{Where the account stops.}{11}{paragraph*.41}%
+\contentsline {section}{\numberline {16}One Mechanism}{11}{section.16}%
+\contentsline {section}{\numberline {17}What Is Owed}{11}{section.17}%
+\contentsline {section}{Conclusion}{13}{section.17}%

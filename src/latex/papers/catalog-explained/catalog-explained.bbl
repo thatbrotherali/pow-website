@@ -1,0 +1,376 @@
+\begin{thebibliography}{56}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Abbott et~al.(2016)]{abbott2016}
+B.~P. Abbott et~al.
+\newblock {Observation of gravitational waves from a binary black hole merger}.
+\newblock \emph{Physical Review Letters}, 116:\penalty0 061102, 2016.
+
+\bibitem[Abbott et~al.(2017)]{abbott2017speed}
+B.~P. Abbott et~al.
+\newblock {Gravitational Waves and Gamma-Rays from a Binary Neutron Star
+  Merger: {GW170817} and {GRB 170817A}}.
+\newblock \emph{The Astrophysical Journal Letters}, 848:\penalty0 L13, 2017.
+
+\bibitem[Asenbaum et~al.(2020)Asenbaum, Overstreet, Kim, Curti, and
+  Kasevich]{asenbaum2020}
+Peter Asenbaum, Chris Overstreet, Minjeong Kim, Joseph Curti, and Mark~A.
+  Kasevich.
+\newblock {Atom-interferometric test of the equivalence principle at the
+  $10^{-12}$ level}.
+\newblock \emph{Physical Review Letters}, 125:\penalty0 191101, 2020.
+
+\bibitem[Banik et~al.(2024)]{banik2024}
+Indranil Banik et~al.
+\newblock {Strong Constraints on the Gravitational Law from {Gaia DR3} Wide
+  Binaries}.
+\newblock \emph{Monthly Notices of the Royal Astronomical Society},
+  527:\penalty0 4573--4615, 2024.
+
+\bibitem[Bartlett and {Van Buren}(1986)]{bartlett1986}
+D.~F. Bartlett and D.~{Van Buren}.
+\newblock {Equivalence of Active and Passive Gravitational Mass Using the
+  {Moon}}.
+\newblock \emph{Physical Review Letters}, 57:\penalty0 21--24, 1986.
+
+\bibitem[Bertotti et~al.(2003)Bertotti, Iess, and Tortora]{bertotti2003}
+B.~Bertotti, L.~Iess, and P.~Tortora.
+\newblock {A Test of {General Relativity} Using Radio Links with the {Cassini}
+  Spacecraft}.
+\newblock \emph{Nature}, 425:\penalty0 374--376, 2003.
+
+\bibitem[Cavendish(1798)]{cavendish1798}
+Henry Cavendish.
+\newblock {Experiments to Determine the Density of the Earth}.
+\newblock \emph{Philosophical Transactions of the Royal Society of London},
+  88:\penalty0 469--526, 1798.
+
+\bibitem[Chae(2024)]{chae2024}
+Kyu-Hyun Chae.
+\newblock {Robust evidence for the breakdown of standard gravity at low
+  acceleration from statistically pure binaries free of hidden companions}.
+\newblock \emph{Astrophysical Journal}, 960:\penalty0 114, 2024.
+\newblock doi:10.3847/1538-4357/ad0ed5.
+
+\bibitem[Chou et~al.(2010)Chou, Hume, Rosenband, and Wineland]{chou2010}
+C.~W. Chou, D.~B. Hume, T.~Rosenband, and D.~J. Wineland.
+\newblock {Optical Clocks and Relativity}.
+\newblock \emph{Science}, 329:\penalty0 1630--1633, 2010.
+\newblock \doi{10.1126/science.1192720}.
+
+\bibitem[Colella et~al.(1975)Colella, Overhauser, and Werner]{colella1975}
+R.~Colella, A.~W. Overhauser, and S.~A. Werner.
+\newblock {Observation of gravitationally induced quantum interference}.
+\newblock \emph{Physical Review Letters}, 34:\penalty0 1472--1474, 1975.
+
+\bibitem[{DESI Collaboration}(2025)]{desi2025}
+{DESI Collaboration}.
+\newblock {{DESI DR2} results {II}: measurements of baryon acoustic
+  oscillations and cosmological constraints}.
+\newblock Physical Review D, doi:10.1103/tr6y-kpc6; arXiv:2503.14738, 2025.
+
+\bibitem[Dyson et~al.(1920)Dyson, Eddington, and Davidson]{dyson1920}
+F.~W. Dyson, A.~S. Eddington, and C.~Davidson.
+\newblock {A Determination of the Deflection of Light by the Sun's
+  Gravitational Field}.
+\newblock \emph{Philosophical Transactions of the Royal Society A},
+  220:\penalty0 291--333, 1920.
+
+\bibitem[{Event Horizon Telescope Collaboration}(2022)]{eht2022}
+{Event Horizon Telescope Collaboration}.
+\newblock {First {Sagittarius A*} Event Horizon Telescope Results. {I}. The
+  Shadow of the Supermassive Black Hole in the Center of the {Milky Way}}.
+\newblock \emph{Astrophysical Journal Letters}, 930:\penalty0 L12, 2022.
+
+\bibitem[Everitt et~al.(2011)]{everitt2011}
+C.~W.~F. Everitt et~al.
+\newblock {{Gravity Probe B}: Final Results of a Space Experiment to Test
+  {General Relativity}}.
+\newblock \emph{Physical Review Letters}, 106:\penalty0 221101, 2011.
+
+\bibitem[Fonseca et~al.(2021)]{fonseca2021}
+E.~Fonseca et~al.
+\newblock {Refined mass and geometric measurements of the high-mass {PSR
+  J0740+6620}}.
+\newblock \emph{Astrophysical Journal Letters}, 915:\penalty0 L12, 2021.
+
+\bibitem[Gerritsma et~al.(2010)]{gerritsma2010}
+R.~Gerritsma et~al.
+\newblock {Quantum Simulation of the {Dirac} Equation}.
+\newblock \emph{Nature}, 463:\penalty0 68--71, 2010.
+
+\bibitem[{GRAVITY Collaboration}(2020)]{gravity2020}
+{GRAVITY Collaboration}.
+\newblock {Detection of the {Schwarzschild} precession in the orbit of the star
+  {S2} near the {Galactic} centre massive black hole}.
+\newblock \emph{Astronomy and Astrophysics}, 636:\penalty0 L5, 2020.
+
+\bibitem[Gullstrand(1922)]{gullstrand1922}
+Allvar Gullstrand.
+\newblock {Allgemeine L{\"o}sung des statischen Eink{\"o}rperproblems in der
+  {Einsteinschen} Gravitationstheorie}.
+\newblock \emph{Arkiv f{\"o}r Matematik, Astronomi och Fysik}, 16\penalty0
+  (8):\penalty0 1--15, 1922.
+
+\bibitem[Hamilton and Lisle(2008)]{hamilton2008}
+Andrew J.~S. Hamilton and Jason~P. Lisle.
+\newblock {The River Model of Black Holes}.
+\newblock \emph{American Journal of Physics}, 76:\penalty0 519--532, 2008.
+
+\bibitem[Joyce et~al.(2018)]{joyce2018}
+S.~R.~G. Joyce et~al.
+\newblock {The gravitational redshift of {Sirius B}}.
+\newblock \emph{Monthly Notices of the Royal Astronomical Society},
+  481:\penalty0 2361--2370, 2018.
+
+\bibitem[Kramer et~al.(2021)]{kramer2021}
+M.~Kramer et~al.
+\newblock {Strong-field gravity tests with the double pulsar}.
+\newblock \emph{Physical Review X}, 11:\penalty0 041050, 2021.
+
+\bibitem[Lelli et~al.(2016)Lelli, McGaugh, and Schombert]{lelli2016btfr}
+Federico Lelli, Stacy~S. McGaugh, and James~M. Schombert.
+\newblock {The small scatter of the baryonic {Tully}--{Fisher} relation}.
+\newblock \emph{Astrophysical Journal Letters}, 816:\penalty0 L14, 2016.
+
+\bibitem[McGaugh et~al.(2016)McGaugh, Lelli, and Schombert]{mcgaugh2016}
+Stacy~S. McGaugh, Federico Lelli, and James~M. Schombert.
+\newblock {Radial Acceleration Relation in Rotationally Supported Galaxies}.
+\newblock \emph{Physical Review Letters}, 117:\penalty0 201101, 2016.
+
+\bibitem[Mistele et~al.(2024)Mistele, McGaugh, Lelli, Schombert, and
+  Li]{mistele2024}
+Tobias Mistele, Stacy McGaugh, Federico Lelli, James Schombert, and Pengfei Li.
+\newblock {Indefinitely flat circular velocities and the baryonic
+  {Tully}--{Fisher} relation from weak lensing}.
+\newblock \emph{Astrophysical Journal Letters}, 969:\penalty0 L3, 2024.
+
+\bibitem[M{\"u}ller et~al.(2010)M{\"u}ller, Peters, and Chu]{mueller2010}
+Holger M{\"u}ller, Achim Peters, and Steven Chu.
+\newblock {A precision measurement of the gravitational redshift by the
+  interference of matter waves}.
+\newblock \emph{Nature}, 463:\penalty0 926--929, 2010.
+
+\bibitem[Mu{\~n}oz~de Nova et~al.(2019)Mu{\~n}oz~de Nova, Golubkov, Kolobov,
+  and Steinhauer]{munoz2019}
+Juan~Ram{\'o}n Mu{\~n}oz~de Nova, Katrine Golubkov, Victor~I. Kolobov, and Jeff
+  Steinhauer.
+\newblock {Observation of thermal {Hawking} radiation and its temperature in an
+  analogue black hole}.
+\newblock \emph{Nature}, 569:\penalty0 688--691, 2019.
+
+\bibitem[Nesvizhevsky et~al.(2002)]{nesvizhevsky2002}
+V.~V. Nesvizhevsky et~al.
+\newblock {Quantum States of Neutrons in the Earth's Gravitational Field}.
+\newblock \emph{Nature}, 415:\penalty0 297--299, 2002.
+
+\bibitem[Painlev{\'e}(1921)]{painleve1921}
+Paul Painlev{\'e}.
+\newblock {La m{\'e}canique classique et la th{\'e}orie de la relativit{\'e}}.
+\newblock \emph{Comptes Rendus de l'Acad{\'e}mie des Sciences}, 173:\penalty0
+  677--680, 1921.
+
+\bibitem[{Planck Collaboration}(2020)]{planck2020}
+{Planck Collaboration}.
+\newblock {Planck 2018 Results. VI. Cosmological Parameters}.
+\newblock \emph{Astronomy and Astrophysics}, 641:\penalty0 A6, 2020.
+
+\bibitem[Pound and Rebka(1960)]{pound1960}
+R.~V. Pound and G.~A. Rebka.
+\newblock {Apparent Weight of Photons}.
+\newblock \emph{Physical Review Letters}, 4:\penalty0 337--341, 1960.
+
+\bibitem[Rashada(2026{\natexlab{a}})]{rashadaPart11}
+Shareef~Ali Rashada.
+\newblock {Re-examining the Four (Part 11, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-11-re-examining-the-four/},
+  2026{\natexlab{a}}.
+
+\bibitem[Rashada(2026{\natexlab{b}})]{rashadaPart13}
+Shareef~Ali Rashada.
+\newblock {The Moon, the Tides and the Rhythms of Life (Part 13, second
+  edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-13-the-moon-gravimetric-modulation-and-the-resonant-biology-of-/},
+  2026{\natexlab{b}}.
+
+\bibitem[Rashada(2026{\natexlab{c}})]{rashadaPart14}
+Shareef~Ali Rashada.
+\newblock {From Revelation to Foundation: Graviton Pressure Theory, Stated in
+  One Piece (Part 14, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-14-from-revelation-to-foundation/},
+  2026{\natexlab{c}}.
+
+\bibitem[Rashada(2026{\natexlab{d}})]{rashadaPart16}
+Shareef~Ali Rashada.
+\newblock {The Properties of Gravitational Fields: Inflow, Counterflow, and the
+  Shells That Rhythm Builds (Part 16, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-16-the-properties-of-gravitational-fields/},
+  2026{\natexlab{d}}.
+
+\bibitem[Rashada(2026{\natexlab{e}})]{rashadaPart17}
+Shareef~Ali Rashada.
+\newblock {The Definition of Mass (Part 17, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-17-the-definition-of-mass/},
+  2026{\natexlab{e}}.
+
+\bibitem[Rashada(2026{\natexlab{f}})]{rashadaPart18}
+Shareef~Ali Rashada.
+\newblock {The Nature of Time (Part 18, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-18-the-nature-of-time-in-gpt/},
+  2026{\natexlab{f}}.
+
+\bibitem[Rashada(2026{\natexlab{g}})]{rashadaPart19}
+Shareef~Ali Rashada.
+\newblock {The Pathway to Matter (Part 19, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-19-the-pathway-to-matter/},
+  2026{\natexlab{g}}.
+
+\bibitem[Rashada(2026{\natexlab{h}})]{rashadaPart23}
+Shareef~Ali Rashada.
+\newblock {The Mathematical Foundation (Part 23, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-23-the-mathematical-foundation/},
+  2026{\natexlab{h}}.
+
+\bibitem[Rashada(2026{\natexlab{i}})]{rashadaPart24}
+Shareef~Ali Rashada.
+\newblock {Units, Constants and Conversions: The Numbers of the Medium (Part
+  24, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-24-gpt-unit-system/},
+  2026{\natexlab{i}}.
+
+\bibitem[Rashada(2026{\natexlab{j}})]{rashadaPart25}
+Shareef~Ali Rashada.
+\newblock {The Medium at Its Limits: Following the Inflow to the Speed of Light
+  (Part 25, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-25-constants-conversions/},
+  2026{\natexlab{j}}.
+
+\bibitem[Rashada(2026{\natexlab{k}})]{rashadaPart26}
+Shareef~Ali Rashada.
+\newblock {Planetary Mechanics: Orbits, Spin and Stability in a Flowing Medium
+  (Part 26, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-26-planetary-mechanics/},
+  2026{\natexlab{k}}.
+
+\bibitem[Rashada(2026{\natexlab{l}})]{rashadaPart28}
+Shareef~Ali Rashada.
+\newblock {Resonance Transmissions: Light, Sound and Electricity in the Medium
+  (Part 28, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-28-resonance-transmissions/},
+  2026{\natexlab{l}}.
+
+\bibitem[Rashada(2026{\natexlab{m}})]{rashadaPart29}
+Shareef~Ali Rashada.
+\newblock {Experimental Divergence: Physical Phenomena vs Abstract Geometry
+  (Part 29, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-29-experimental-divergence/},
+  2026{\natexlab{m}}.
+
+\bibitem[Rashada(2026{\natexlab{n}})]{rashadaPart3}
+Shareef~Ali Rashada.
+\newblock {The Gravity Catalog: What Gravity Does, How It Is Explained, and Why
+  the Explanations Do Not Agree (Part 3, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-03-the-gravity-catalog/},
+  2026{\natexlab{n}}.
+
+\bibitem[Rashada(2026{\natexlab{o}})]{rashadaPart30}
+Shareef~Ali Rashada.
+\newblock {Conclusion: The Restoration of Reality (Part 30, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-30-conclusion/},
+  2026{\natexlab{o}}.
+
+\bibitem[Rashada(2026{\natexlab{p}})]{rashadaPart5}
+Shareef~Ali Rashada.
+\newblock {Graviton Pressure Theory: Causality Restored (Part 5, second
+  edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-05-graviton-pressure-theory/},
+  2026{\natexlab{p}}.
+
+\bibitem[Rashada(2026{\natexlab{q}})]{rashadaPart6}
+Shareef~Ali Rashada.
+\newblock {Redefining Work: A Causal Reconstruction of Force, Stability, and
+  Energy Under Graviton Pressure Theory (Part 6, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-06-redefining-work/},
+  2026{\natexlab{q}}.
+
+\bibitem[Rashada(2026{\natexlab{r}})]{rashadaPart7}
+Shareef~Ali Rashada.
+\newblock {The Illusion of Pull (Part 7, second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-07-the-illusion-of-pull/},
+  2026{\natexlab{r}}.
+
+\bibitem[Rashada(2026{\natexlab{s}})]{rashadaPart9}
+Shareef~Ali Rashada.
+\newblock {Existing Evidence Supporting Graviton Pressure Theory (Part 9,
+  second edition)}.
+\newblock
+  \url{https://peopleoftheworld.net/graviton-pressure-theory/full-framework/part-09-existing-evidence-supporting-graviton-pressure-theory/},
+  2026{\natexlab{s}}.
+
+\bibitem[Riess et~al.(2022)]{riess2022}
+Adam~G. Riess et~al.
+\newblock {A comprehensive measurement of the local value of the {Hubble}
+  constant with 1 km s$^{-1}$ Mpc$^{-1}$ uncertainty from the {Hubble Space
+  Telescope} and the {SH0ES} team}.
+\newblock \emph{Astrophysical Journal Letters}, 934:\penalty0 L7, 2022.
+
+\bibitem[Shapiro et~al.(2004)Shapiro, Davis, Lebach, and Gregory]{shapiro2004}
+S.~S. Shapiro, J.~L. Davis, D.~E. Lebach, and J.~S. Gregory.
+\newblock {Measurement of the solar gravitational deflection of radio waves
+  using geodetic very-long-baseline interferometry data, 1979--1999}.
+\newblock \emph{Physical Review Letters}, 92:\penalty0 121101, 2004.
+
+\bibitem[Unruh(1981)]{unruh1981}
+W.~G. Unruh.
+\newblock {Experimental black-hole evaporation?}
+\newblock \emph{Physical Review Letters}, 46:\penalty0 1351--1353, 1981.
+
+\bibitem[Weinfurtner et~al.(2011)Weinfurtner, Tedford, Penrice, Unruh, and
+  Lawrence]{weinfurtner2011}
+Silke Weinfurtner, Edmund~W. Tedford, Matthew C.~J. Penrice, William~G. Unruh,
+  and Gregory~A. Lawrence.
+\newblock {Measurement of stimulated {Hawking} emission in an analogue system}.
+\newblock \emph{Physical Review Letters}, 106:\penalty0 021302, 2011.
+
+\bibitem[Weisberg and Huang(2016)]{weisberg2016}
+J.~M. Weisberg and Y.~Huang.
+\newblock {Relativistic measurements from timing the binary pulsar {PSR
+  B1913+16}}.
+\newblock \emph{Astrophysical Journal}, 829:\penalty0 55, 2016.
+
+\bibitem[Williams et~al.(2012)Williams, Turyshev, and Boggs]{williams2012}
+James~G. Williams, Slava~G. Turyshev, and Dale~H. Boggs.
+\newblock {Lunar Laser Ranging Tests of the Equivalence Principle}.
+\newblock \emph{Classical and Quantum Gravity}, 29:\penalty0 184004, 2012.
+
+\bibitem[Wolf et~al.(2011)Wolf, Blanchet, Bord{\'e}, Reynaud, Salomon, and
+  Cohen-Tannoudji]{wolf2011}
+Peter Wolf, Luc Blanchet, Christian~J. Bord{\'e}, Serge Reynaud, Christophe
+  Salomon, and Claude Cohen-Tannoudji.
+\newblock {Does an atom interferometer test the gravitational redshift at the
+  Compton frequency?}
+\newblock \emph{Classical and Quantum Gravity}, 28:\penalty0 145017, 2011.
+
+\end{thebibliography}
