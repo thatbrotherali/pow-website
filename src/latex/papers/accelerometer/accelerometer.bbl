@@ -1,0 +1,74 @@
+\begin{thebibliography}{12}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Brown(2005)]{brown2005}
+Harvey~R. Brown.
+\newblock \emph{{Physical Relativity: Space-time Structure from a Dynamical
+  Perspective}}.
+\newblock Oxford University Press, 2005.
+
+\bibitem[Deser(1970)]{deser1970}
+Stanley Deser.
+\newblock {Self-interaction and gauge invariance}.
+\newblock \emph{General Relativity and Gravitation}, 1:\penalty0 9--18, 1970.
+
+\bibitem[Einstein(1916)]{einstein1916}
+Albert Einstein.
+\newblock {Die Grundlage der allgemeinen Relativit{\"a}tstheorie}.
+\newblock \emph{Annalen der Physik}, 49:\penalty0 769--822, 1916.
+
+\bibitem[Feynman et~al.(1995)Feynman, Morinigo, and Wagner]{feynman1995}
+Richard~P. Feynman, Fernando~B. Morinigo, and William~G. Wagner.
+\newblock \emph{{Feynman Lectures on Gravitation}}.
+\newblock Addison-Wesley, 1995.
+
+\bibitem[{IEEE}(2018)]{ieee1293}
+{IEEE}.
+\newblock {IEEE Standard Specification Format Guide and Test Procedure for
+  Linear Single-Axis, Nongyroscopic Accelerometers}.
+\newblock IEEE Std 1293-2018, 2018.
+
+\bibitem[Misner et~al.(1973)Misner, Thorne, and Wheeler]{mtw1973}
+Charles~W. Misner, Kip~S. Thorne, and John~A. Wheeler.
+\newblock \emph{{Gravitation}}.
+\newblock W. H. Freeman, 1973.
+
+\bibitem[Niebauer et~al.(1995)Niebauer, Sasagawa, Faller, Hilt, and
+  Klopping]{niebauer1995}
+T.~M. Niebauer, G.~S. Sasagawa, J.~E. Faller, R.~Hilt, and F.~Klopping.
+\newblock {A new generation of absolute gravimeters}.
+\newblock \emph{Metrologia}, 32:\penalty0 159--180, 1995.
+
+\bibitem[Norton(1985)]{norton1985}
+John~D. Norton.
+\newblock {What was Einstein's principle of equivalence?}
+\newblock \emph{Studies in History and Philosophy of Science}, 16:\penalty0
+  203--246, 1985.
+
+\bibitem[Ohanian and Ruffini(2013)]{ohanian2013}
+Hans~C. Ohanian and Remo Ruffini.
+\newblock \emph{{Gravitation and Spacetime}}.
+\newblock Cambridge University Press, 3rd edition, 2013.
+
+\bibitem[Rindler(2006)]{rindler2006}
+Wolfgang Rindler.
+\newblock \emph{{Relativity: Special, General, and Cosmological}}.
+\newblock Oxford University Press, 2nd edition, 2006.
+
+\bibitem[Touboul et~al.(2022)]{touboul2022}
+Pierre Touboul et~al.
+\newblock {MICROSCOPE mission: final results of the test of the equivalence
+  principle}.
+\newblock \emph{Physical Review Letters}, 129:\penalty0 121102, 2022.
+
+\bibitem[Weinberg(1965)]{weinberg1965}
+Steven Weinberg.
+\newblock {Photons and gravitons in perturbation theory: derivation of
+  Maxwell's and Einstein's equations}.
+\newblock \emph{Physical Review}, 138:\penalty0 B988--B1002, 1965.
+
+\end{thebibliography}

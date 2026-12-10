@@ -1,0 +1,20 @@
+\contentsline {section}{Abstract}{2}{Doc-Start}%
+\contentsline {section}{\numberline {1}Introduction}{2}{section.1}%
+\contentsline {section}{\numberline {2}Three Meanings of ``Acceleration''}{2}{section.2}%
+\contentsline {section}{\numberline {3}What an Accelerometer Measures}{3}{section.3}%
+\contentsline {section}{\numberline {4}Where the Numbers Come From}{4}{section.4}%
+\contentsline {paragraph}{Accelerometers are calibrated in gravity.}{4}{paragraph*.2}%
+\contentsline {paragraph}{Local gravity is measured by timing a fall.}{4}{paragraph*.3}%
+\contentsline {paragraph}{The circle.}{4}{paragraph*.4}%
+\contentsline {section}{\numberline {5}When the Instrument and the Definition Come Apart}{4}{section.5}%
+\contentsline {section}{\numberline {6}The Circularity}{5}{section.6}%
+\contentsline {section}{\numberline {7}The Strongest Reply, and Its Limits}{5}{section.7}%
+\contentsline {paragraph}{The reply.}{5}{paragraph*.5}%
+\contentsline {paragraph}{Assessment.}{5}{paragraph*.6}%
+\contentsline {paragraph}{A further point the reply does not reach.}{6}{paragraph*.7}%
+\contentsline {section}{\numberline {8}Why the Equivocation Matters}{6}{section.8}%
+\contentsline {paragraph}{It inverts the structure of the theory.}{6}{paragraph*.8}%
+\contentsline {paragraph}{It uses the word's meaning and declines its consequences.}{6}{paragraph*.9}%
+\contentsline {paragraph}{It invites the charge of unfalsifiability.}{6}{paragraph*.10}%
+\contentsline {section}{\numberline {9}A Careful Presentation}{6}{section.9}%
+\contentsline {section}{Conclusion}{7}{section.9}%
