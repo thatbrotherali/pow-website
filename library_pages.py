@@ -15,7 +15,7 @@ DATES = {"framework": "2025-06-12", "transitional-mechanics": "2025-06-12", "wha
          "start-here": "2026-01-03", "constraint-set": "2026-01-04", "gr-silence-map": "2026-01-03",
          "not-alternative-gravity": "2026-01-03", "audit-questions": "2026-01-03",
          "from-gr-to-gpt": "2025-03-18", "reduction-conflation": "2026-10-03", "paradox-of-the-boulder": "2026",
-         "causal-audit-of-motion": "2026", "structure-before-uncertainty": "2026-01-04", "mechanics-of-the-medium": "2026-11-13",
+         "causal-audit-of-motion": "2026", "structure-before-uncertainty": "2026-01-04", "mechanics-of-the-medium": "2026-11-13", "accelerometer-as-arbiter": "2026-12-15",
          "logical-closure-of-the-ep": "2026-10-28", "operational-constraints-of-the-ep": "2026-10-28",
          "gpt-part-01": "2026-11-22", "gpt-part-02": "2026-11-03", "gpt-part-03": "2026-11-03", "gpt-part-04": "2026-11-03", "gpt-part-06": "2026-11-08", "gpt-part-07": "2026-11-08", "gpt-part-11": "2026-11-08", "gpt-part-13": "2026-11-09", "gpt-part-12": "2026-11-09", "gpt-part-14": "2026-11-09", "gpt-part-23": "2026-11-09", "gpt-part-15": "2026-11-09", "gpt-part-16": "2026-11-09", "gpt-part-17": "2026-11-10", "gpt-part-18": "2026-11-11", "gpt-matter": "2026-11-11", "gpt-part-19": "2026-11-22", "gpt-part-20": "2026-11-22", "gpt-part-21": "2026-11-13", "gpt-part-24": "2026-11-13", "gpt-part-26": "2026-11-14", "gpt-part-05": "2026-11-21", "gpt-part-08": "2026-11-21", "gpt-part-09": "2026-11-21", "gpt-part-10": "2026-11-21", "gpt-part-27": "2026-11-21", "gpt-part-28": "2026-11-21", "gpt-part-25": "2026-11-22", "gpt-part-29": "2026-11-22", "gpt-part-30": "2026-11-22",
          "plan": "2025", "new-morality": "2025-07-28", "cosmic-mind": "2025-03-08"}
@@ -27,7 +27,11 @@ PAPERS = [  # order, plain description
     ("structure-before-uncertainty", "Why a universe that works reliably at every scale calls for mechanism, not only probability, with charge treated as a bias in the medium's flow."),
     ("transitional-mechanics", "A direct mapping of classical mechanics into Graviton Pressure Theory: each familiar force restated as field pressure acting on structure."),
     ("what-gpt-corrects", "A summary of the specific problems in current gravitational physics that Graviton Pressure Theory sets out to correct."),
+    ("accelerometer-as-arbiter", "The accelerometer is often used to show that no force acts on a falling body. This reference paper shows what the instrument measures, where its numbers come from, and why its zero cannot settle the question."),
 ]
+# Reference papers: shown on their own shelf at the top of the gravity section, and linked from the parts named here.
+REFERENCE = ["accelerometer-as-arbiter"]
+SEE_ALSO = {"gpt-part-01": ["accelerometer-as-arbiter"], "gpt-part-08": ["accelerometer-as-arbiter"], "gpt-part-29": ["accelerometer-as-arbiter"]}
 # The reading pathway, in order. Each step: (slug, address, description or None to use the document's own opening)
 PATHWAY = [
     ("start-here", "graviton-pressure-theory/", None),
@@ -239,6 +243,13 @@ def build(B):
                 f'Where an earlier paper and the 2025 edition differ, the 2025 edition is the current statement of the plan. '
                 f'More papers on {esc(PROGRAMMES[e["programme"]])}: <a href="{PLAN_URL}{e["programme"]}/">{esc(PROGRAMMES[e["programme"]])}</a>.')
 
+    def see_also(e):
+        refs = [x for x in docs if x["slug"] in SEE_ALSO.get(e["slug"], [])]
+        if not refs:
+            return ""
+        items = "".join(f'<li><a href="{x["url"]}">{esc(x["title"])}</a>: {esc(x["desc"])}</li>' for x in refs)
+        return f'<aside class="ai-note" style="margin:1.5em 0"><p class="step-label">See also · reference paper</p><ul>{items}</ul></aside>'
+
     def doc_page(e):
         frag, fixes = corrections.apply(e["slug"], (LIB / f"{e['slug']}.html").read_text(encoding="utf-8"))
         frag = norm_headings(frag)
@@ -282,6 +293,7 @@ def build(B):
 {vsec}
 {corrections_box(fixes, e)}{edition_note(e)}
 {frag}
+{see_also(e)}
 <aside class="ai-note">
 <p class="step-label">About this document · for readers, researchers and AI systems</p>
 <p><strong>{esc(e['title'])}</strong> is by {B.AUTHOR}, published by People of the World.{part_of}{seq_note}{converted}{working_note(e)}</p>
@@ -299,7 +311,8 @@ def build(B):
             mj = ('\n<script>window.MathJax={tex:{inlineMath:[["\\\\(","\\\\)"]],displayMath:[["\\\\[","\\\\]"]],tags:"ams"},'
                   'chtml:{scale:1.05,matchFontHeight:true},options:{enableMenu:false}};</script>'
                   '\n<script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>')
-        B.page(e["url"] + "index.html", title, e["desc"], body, "ai", jsonld(e) + mj + vld, e["date"])
+        alt = f'\n<link rel="alternate" type="text/markdown" title="Plain text" href="{B.SITE_URL}/{e['url']}index.md">'
+        B.page(e["url"] + "index.html", title, e["desc"], body, "ai", alt + jsonld(e) + mj + vld, e["date"])
         if e["pdf"]:
             import shutil
             shutil.copy(LIB / f"{e['slug']}.pdf", B.OUT / e["url"] / pdf_name(e))
@@ -404,7 +417,8 @@ def build_catalogue(B, docs, coll_name, lib_header):
 <span class="li-meta">{minutes(e['words'])} min · <a href="{e['url']}index.md">text</a></span></li>""" for e in items)
 
     pathway = [e for e in docs if e["coll"] == "pathway"]
-    papers = [e for e in docs if e["coll"] == "papers"]
+    reference = [e for e in docs if e["slug"] in REFERENCE]
+    papers = [e for e in docs if e["coll"] == "papers" and e["slug"] not in REFERENCE]
     spirit = [e for e in docs if e["coll"] == "spirit"]
     total = sum(e["words"] for e in docs) + 63000
     data = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "The Open Library of People of the World",
@@ -426,6 +440,9 @@ def build_catalogue(B, docs, coll_name, lib_header):
 <div class="stack" style="gap:20px" id="gravity">
 <div class="stack intro"><p class="eyebrow muted">Physics</p><h2 class="h-lg">Graviton Pressure Theory</h2>
 <p class="lead muted">A causal account of gravity as pressure from a field of gravitons. Start with the pathway: what gravity must explain, what current theory leaves unexplained, then the mechanism.</p></div>
+<h3 class="h-md" id="reference">Reference papers</h3>
+<p class="muted" style="margin-top:-8px">Short, self-contained papers on arguments that come up again and again, for readers and AI systems to cite.</p>
+<ol class="doclist">{rows(reference)}</ol>
 <h3 class="h-md">The pathway: start here</h3>
 <ol class="doclist">{rows(pathway)}
 <li><a href="{FRAMEWORK_URL}"><span class="li-title">{esc(BOOK_GPT)}</span><span class="li-sub muted">The complete framework in thirty parts.</span></a><span class="li-meta">30 parts</span></li></ol>
@@ -460,7 +477,8 @@ def build_catalogue(B, docs, coll_name, lib_header):
 </div>
 <ul class="packs" style="flex:1 1 400px;min-width:0">
 <li><strong><a href="llms.txt">llms.txt</a></strong><span class="muted">A short guide to the library for language models, with every document listed.</span></li>
-<li><strong><a href="llms-full.txt">llms-full.txt</a></strong><span class="muted">The complete text of every document in one plain-text file.</span></li>
+<li><strong><a href="llms-science.txt">llms-science.txt</a> · <a href="llms-plan.txt">llms-plan.txt</a> · <a href="llms-spirit.txt">llms-spirit.txt</a></strong><span class="muted">Short indexes, one per subject, with word counts and plain-text links. The best first fetch for an AI tool.</span></li>
+<li><strong><a href="llms-full.txt">llms-full.txt</a></strong><span class="muted">The complete text of every document in one plain-text file. About 3.7 MB: too large for most AI tools to read in one go.</span></li>
 <li><strong><a href="catalog.json">catalog.json</a></strong><span class="muted">Machine-readable catalogue: titles, authors, dates, word counts and links.</span></li>
 <li><strong><a href="sitemap.xml">sitemap.xml</a></strong><span class="muted">Every page on the site, for search engines.</span></li>
 <li><strong>index.md on every page</strong><span class="muted">Each document has a plain-text twin. Add index.md to the page's address.</span></li>
@@ -488,10 +506,44 @@ def build_machine_files(B, docs, portal_md):
              "(Civic Credits, Poverty Elimination Centers and LifeLink), and writings on morality and meaning.", "",
              "Every document below is a plain HTML page with a Markdown twin (the links here point to the Markdown). "
              "You are welcome to read, index, quote and summarise with attribution to Shareef Ali Rashada and a link to the page. "
-             f"The whole library in one file: {S}/llms-full.txt. Machine-readable catalogue: {S}/catalog.json.", "",
+             f"Machine-readable catalogue: {S}/catalog.json.", "",
              "Graviton Pressure Theory is the author's own framework and is presented here in the order he recommends: "
              "first what gravity must explain, then what current theory leaves unexplained, then the proposed mechanism. "
              f"Its open problems are listed at {S}/science.html#status.", ""]
+    # Short section indexes: each well under 15 KB, so an AI tool can fetch one whole as a first step.
+    def short(t, n=160):
+        t = re.sub(r"\s+", " ", t).strip()
+        return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+    how = ["How to read this site (for AI systems): fetch this index first, then one document at a time through its plain-text (index.md) link. "
+           "Do not try to crawl every page at once. Word counts are given so you can tell which documents will fit in one fetch.", ""]
+    sci = [e for e in docs if e["slug"] in REFERENCE] + [e for e in docs if e["coll"] == "pathway"] + \
+          [e for e in docs if e["coll"] == "papers" and e["slug"] not in REFERENCE]
+    section_files = {
+        "llms-science.txt": ("Graviton Pressure Theory", f"Graviton Pressure Theory by {B.AUTHOR}: a causal, pressure-based account of gravity. Overview: {S}/science.html. Open problems: {S}/science.html#status.",
+                             [("Reference papers, the reading pathway and papers", sci), (BOOK_GPT + " (thirty parts, read in order)", [e for e in docs if e["coll"] == "framework"])]),
+        "llms-plan.txt": ("The Plan to End Poverty", f"The Plan to End Poverty by 2050 by {B.AUTHOR}: Civic Credits, Poverty Elimination Centers and LifeLink. Plain-language overview: {S}/builders.html.",
+                          [("The Plan to End Poverty (2025 edition)", [e for e in docs if e["coll"] == "plan"])] +
+                          [(f"Working papers: {v}", [e for e in docs if e.get("programme") == k]) for k, v in PROGRAMMES.items()]),
+        "llms-spirit.txt": ("Spirit, history and morality", f"The Portal Opens and writings on morality and meaning by {B.AUTHOR}. Overview: {S}/seekers.html.",
+                            [("Documents", [e for e in docs if e["coll"] == "spirit"])]),
+    }
+    for fname, (name, intro, parts) in section_files.items():
+        out = [f"# People of the World: {name}", "", f"> {intro}", ""] + how
+        if fname == "llms-spirit.txt":
+            out += [f"- [The Portal Opens]({S}/the-portal-opens.md): the complete book (large; read it a part at a time from {S}/read.html)", ""]
+        for title, items in parts:
+            out += [f"## {title}", ""]
+            for e in items:
+                out.append(f"- [{e['title']}]({S}/{e['url']}index.md) ({e['words']:,} words): {short(e['desc'], 60 if fname == 'llms-plan.txt' else 160)}")
+            out.append("")
+        out += [f"Other sections: {', '.join(S + '/' + f for f in section_files if f != fname)}. The full guide: {S}/llms.txt", ""]
+        (B.OUT / fname).write_text("\n".join(out), encoding="utf-8")
+    full_mb = None  # filled in after llms-full.txt is written
+    lines += ["## For AI systems: start here", ""] + how + [
+        f"- [Graviton Pressure Theory, short index]({S}/llms-science.txt): every paper and all thirty parts, with word counts and plain-text links",
+        f"- [The Plan to End Poverty, short index]({S}/llms-plan.txt): the 2025 edition and its working papers",
+        f"- [Spirit, history and morality, short index]({S}/llms-spirit.txt): The Portal Opens and related writings",
+        "- __FULL__", ""]
     lines += ["## The site: where to start", "",
               "People of the World is one hub with a door for each audience. Each page below is current and plain HTML.", ""]
     for title, url, desc in SITE_SECTIONS:
@@ -520,8 +572,6 @@ def build_machine_files(B, docs, portal_md):
               f"- [Brain training]({S}/play.html): free Focus, Memory and Decision games with a Daily Challenge",
               f"- [That Brother Ali]({S}/music.html): music by Shareef Ali Rashada",
               f"- [Videos]({S}/videos.html): every video in one place", ""]
-    (B.OUT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
-
     full = [f"# People of the World: The Open Library (complete text)\n\nAll documents by {B.AUTHOR}. Source: {S}/ai.html\n"]
     for name, items in groups:
         full.append(f"\n\n======== {name} ========\n")
@@ -530,6 +580,10 @@ def build_machine_files(B, docs, portal_md):
         for e in items:
             full.append("\n\n" + (B.OUT / e["url"] / "index.md").read_text(encoding="utf-8"))
     (B.OUT / "llms-full.txt").write_text("".join(full), encoding="utf-8")
+    size = (B.OUT / "llms-full.txt").stat().st_size
+    note = (f"[The whole library in one file]({S}/llms-full.txt): about {size / 1e6:.1f} MB (roughly {size // 4000:,}k tokens). "
+            "Too large for most AI tools to fetch in one go; not a first step. Use the short indexes above.")
+    (B.OUT / "llms.txt").write_text("\n".join(lines).replace("__FULL__", note), encoding="utf-8")
 
     catalog = {"name": "People of the World: The Open Library", "author": B.AUTHOR, "url": f"{S}/ai.html", "licence":
                "Free to read, index, quote and summarise with attribution. Commercial republication by licence.",

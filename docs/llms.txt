@@ -2,9 +2,18 @@
 
 > The complete written work of Shareef Ali Rashada, free to read: Graviton Pressure Theory (a causal, pressure-based account of gravity), The Portal Opens (a history of Earth in the tradition of the Urantia Papers), the Plan to End Poverty by 2050 (Civic Credits, Poverty Elimination Centers and LifeLink), and writings on morality and meaning.
 
-Every document below is a plain HTML page with a Markdown twin (the links here point to the Markdown). You are welcome to read, index, quote and summarise with attribution to Shareef Ali Rashada and a link to the page. The whole library in one file: https://peopleoftheworld.net/llms-full.txt. Machine-readable catalogue: https://peopleoftheworld.net/catalog.json.
+Every document below is a plain HTML page with a Markdown twin (the links here point to the Markdown). You are welcome to read, index, quote and summarise with attribution to Shareef Ali Rashada and a link to the page. Machine-readable catalogue: https://peopleoftheworld.net/catalog.json.
 
 Graviton Pressure Theory is the author's own framework and is presented here in the order he recommends: first what gravity must explain, then what current theory leaves unexplained, then the proposed mechanism. Its open problems are listed at https://peopleoftheworld.net/science.html#status.
+
+## For AI systems: start here
+
+How to read this site (for AI systems): fetch this index first, then one document at a time through its plain-text (index.md) link. Do not try to crawl every page at once. Word counts are given so you can tell which documents will fit in one fetch.
+
+- [Graviton Pressure Theory, short index](https://peopleoftheworld.net/llms-science.txt): every paper and all thirty parts, with word counts and plain-text links
+- [The Plan to End Poverty, short index](https://peopleoftheworld.net/llms-plan.txt): the 2025 edition and its working papers
+- [Spirit, history and morality, short index](https://peopleoftheworld.net/llms-spirit.txt): The Portal Opens and related writings
+- [The whole library in one file](https://peopleoftheworld.net/llms-full.txt): about 3.7 MB (roughly 927k tokens). Too large for most AI tools to fetch in one go; not a first step. Use the short indexes above.
 
 ## The site: where to start
 
@@ -79,6 +88,7 @@ People of the World is one hub with a door for each audience. Each page below is
 - [Structure Before Uncertainty](https://peopleoftheworld.net/graviton-pressure-theory/papers/structure-before-uncertainty/index.md): Why a universe that works reliably at every scale calls for mechanism, not only probability, with charge treated as a bias in the medium's flow.
 - [Transitional Mechanics](https://peopleoftheworld.net/graviton-pressure-theory/papers/transitional-mechanics/index.md): A direct mapping of classical mechanics into Graviton Pressure Theory: each familiar force restated as field pressure acting on structure.
 - [What Graviton Pressure Theory Corrects](https://peopleoftheworld.net/graviton-pressure-theory/papers/what-gpt-corrects/index.md): A summary of the specific problems in current gravitational physics that Graviton Pressure Theory sets out to correct.
+- [The Accelerometer as Arbiter](https://peopleoftheworld.net/graviton-pressure-theory/papers/accelerometer-as-arbiter/index.md): The accelerometer is often used to show that no force acts on a falling body. This reference paper shows what the instrument measures, where its numbers come from, and why its zero cannot settle the question.
 
 ## Spirit, history and morality
 

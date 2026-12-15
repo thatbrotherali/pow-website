@@ -454,6 +454,15 @@
    "lead": "Modern physics predicts outcomes with extraordinary precision yet fails to provide causal mechanisms for inertia, momentum transfer in free fall, time dilation, charge persistence, or the stability of matter. The Equivalence Principle demands mechanical completeness, but General Relativity substitutes geometry for mechanism. This paper restores causality by identifying the vacuum as a pressurized, flowing medium — the graviton field — whose dynamics produce all observed phenomena. We derive inward flow from the Equivalence Principle and static radius constraint, show that weight is ram pressure, inertia is resistance to corridor reorientation, momentum is carved medium structure, time dilation is load-dependent cycle slowing, charge is stabilized directional bias, magnetism is the medium's swirl, and light is coupled medium oscillations. The framework resolves dark matter and dark energy without placeholders. We present five causal criteria and show that GPT satisfies them where mainstream physics does not. Uncertainty is not fundamental — it is undersampling of a deterministic medium operating below measurement resolution.",
    "source": "LaTeX source",
    "pdf": true
+  },
+  {
+   "slug": "accelerometer-as-arbiter",
+   "title": "The Accelerometer as Arbiter",
+   "subtitle": "A Circularity in the Popular Use of the Accelerometer to Show That No Force Acts on a Falling Body",
+   "words": 3191,
+   "lead": "Expositions of General Relativity often settle the question of whether a falling body is accelerating by pointing to an accelerometer. Held still, it reads 9.8 m/s\\(^2\\); dropped, it reads zero. From this it is concluded that the held body accelerates, the falling body does not, and no force acts on the falling body. This paper argues that the inference is circular in three specific ways. First, an accelerometer measures the force passed between its housing and its proof mass, not a change of position or velocity; calling that reading “acceleration” is a definition, not a result of measurement. Second, the instrument’s numbers are calibrated against gravity itself, and the value of local gravity is fixed by timing a falling body: the 9.8 on the shelf is borrowed from the kinematic acceleration of a fall that the argument then says is not an acceleration. Third, an accelerometer can read zero while a force acts, if the force reaches housing and proof mass alike, so its zero cannot show that nothing acts. The paper sets out the strongest reply available to the defender of the standard exposition and finds that it concedes the central point: the accelerometer supplies a quantity that is the same for every observer, which the geometric account chooses to call acceleration. The instrument is a window onto that quantity. It is not a verdict on what acts on a falling body. Nothing here claims that General Relativity is wrong; the claim concerns how it is explained.",
+   "source": "LaTeX source",
+   "pdf": true
   }
  ],
  "plan": [

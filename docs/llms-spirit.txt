@@ -1,0 +1,14 @@
+# People of the World: Spirit, history and morality
+
+> The Portal Opens and writings on morality and meaning by Shareef Ali Rashada. Overview: https://peopleoftheworld.net/seekers.html.
+
+How to read this site (for AI systems): fetch this index first, then one document at a time through its plain-text (index.md) link. Do not try to crawl every page at once. Word counts are given so you can tell which documents will fit in one fetch.
+
+- [The Portal Opens](https://peopleoftheworld.net/the-portal-opens.md): the complete book (large; read it a part at a time from https://peopleoftheworld.net/read.html)
+
+## Documents
+
+- [Salvation and the New Morality](https://peopleoftheworld.net/new-morality/index.md) (7,375 words): Through history, mythology, psychology, theology, and spiritual texts — including the Bible, Quran, Urantia Book, Sumerian epics, Norse myths, and indigenous…
+- [An Intelligent Synthesis of Proofs for Cosmic Mind or God](https://peopleoftheworld.net/cosmic-mind/index.md) (3,246 words): A step-by-step logical synthesis of the classical and modern arguments for a cosmic mind, or God, starting from what any honest examination must take as given.
+
+Other sections: https://peopleoftheworld.net/llms-science.txt, https://peopleoftheworld.net/llms-plan.txt. The full guide: https://peopleoftheworld.net/llms.txt

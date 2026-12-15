@@ -141,6 +141,28 @@ def signup_band(title, text, button, lst, door):
 PAGES = []  # every published page, for sitemap.xml
 
 
+def _pow_links():
+    """The button links set in assets/site.js (POW_LINKS), so every page carries the real address in its HTML.
+    Readers that do not run scripts (most AI tools, some search engines) then see where each button goes;
+    site.js still runs for visitors (Amazon region, hiding unset buttons)."""
+    js = (OUT / "assets" / "site.js").read_text(encoding="utf-8")
+    block = js[js.index("const POW_LINKS = {"):]
+    block = block[:block.index("};")]
+    return dict(re.findall(r'^\s*(\w+):\s*"([^"]*)"', block, re.M))
+
+
+def real_links(doc):
+    links = _pow_links()
+    def fix(m):
+        mid, key = m.group(1), m.group(2)
+        url = links.get(key, "")
+        if not url:
+            return m.group(0)
+        ext = ' target="_blank" rel="noopener"' if url.startswith("http") and "target=" not in mid else ""
+        return f'href="{html.escape(url, quote=True)}"{mid} data-link="{key}"{ext}'
+    return re.sub(r'href="#"([^>]*?) data-link="(\w+)"', fix, doc)
+
+
 def relink(doc, depth):
     """Pages in sub-folders: make root-relative links (assets/..., books.html, graviton-pressure-theory/...) work."""
     if not depth:
@@ -219,7 +241,7 @@ def page(fname, title, desc, body, door="hub", extra_head="", lastmod=None):
 </html>
 """
     doc = doc.replace("/assets/share/__OG__.jpg", f"/assets/share/{share_image(fname, door)}.jpg", 1)
-    doc = relink(doc, fname.count("/"))
+    doc = relink(real_links(doc), fname.count("/"))
     path = OUT / fname
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(doc, encoding="utf-8")
@@ -893,6 +915,7 @@ def build_science():
     step_html = "".join(f'<li><h3>{esc(t)}</h3><p class="muted">{esc(d)}</p></li>' for t, d in steps)
     papers = [
         ("Start here", "From General Relativity to Graviton Pressure Theory", "Why General Relativity describes gravity without explaining it, and what a force-based model offers in its place.", "graviton-pressure-theory/papers/from-gr-to-gpt/"),
+        ("Reference", "The Accelerometer as Arbiter", "The instrument most often used to show that no force acts on a falling body, examined: what it measures, where its numbers come from, and why its zero cannot settle the question.", "graviton-pressure-theory/papers/accelerometer-as-arbiter/"),
         ("The critique", "The Reduction Conflation", "Two theories giving the same numbers do not agree about what exists. How physics switches between force and geometry without saying so.", "graviton-pressure-theory/papers/reduction-conflation/"),
         ("The critique", "The Boulder Audit", "A worked test of what each framework says is physically happening when a boulder rests on the ground.", "graviton-pressure-theory/papers/paradox-of-the-boulder/"),
         ("The theory", "The Unified Framework, all thirty parts", "The complete framework: the graviton field as the physical substrate of gravity, with the mathematical formulation and proposed tests.", "graviton-pressure-theory/full-framework/"),
